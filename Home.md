@@ -2,4 +2,4 @@
 
 
 ### Instalacion 
-[Instalacion](Instalacion)
+[Instalacion](Instalación)
